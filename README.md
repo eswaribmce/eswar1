@@ -1,1 +1,2 @@
-# eswar1gfhc
+### 👋 Hi, I'm Eswar
+- **Languages:** English, Hindi, Telugu
